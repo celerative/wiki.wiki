@@ -1,5 +1,4 @@
-# Research material
-
+# Links
 http://neuralnetworksanddeeplearning.com/
 
 http://selfdrivingcars.mit.edu/
