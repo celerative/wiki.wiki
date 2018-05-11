@@ -1,0 +1,19 @@
+
+# Links
+### Articulos
+- https://cambridgespark.com/content/tutorials/implementing-your-own-recommender-systems-in-Python/index.html
+- mangaki paper http://jill-jenn.net/_static/works/mangaki-recsys2015.pdf
+- netflix paper https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf
+- netflix winner blog http://sifter.org/~simon/journal/20061211.html
+- https://beckernick.github.io/matrix-factorization-recommender/
+- https://www.coursera.org/specializations/recommender-systems
+
+### Libs
+- http://surpriselib.com/ explained-->(https://www.youtube.com/watch?v=z0dx-YckFko)
+- lightfm https://github.com/lyst/lightfm
+- crab http://muricoca.github.io/crab/tutorial.html
+- https://github.com/ocelma/python-recsys
+- https://github.com/Mendeley/mrec
+- https://github.com/ibayer/fastFM
+- https://github.com/jfloff/pywFM
+- https://github.com/coreylynch/pyFM
