@@ -11,29 +11,6 @@ private void InitializePlayerPosition()
 }
 ```
 
-## Usar nombres descriptivos
-
-Mal:
-```
-public int p;
-public Vector3 v;
-
-public void DoIt() 
-{
-  ...
-}
-```
-Mejor:
-```
-public int EnemiesCount;
-public Vector3 SpawnPosition;
-
-public void SpawnPlayer() 
-{
-  ...
-}
-```
-
 ## Modificadores de accesibilidad
 
 Especificar explicitamente los modificadores de accesibilidad por estas razones:
@@ -73,5 +50,28 @@ public void Attack()
       ...
     }
   }
+}
+```
+
+## Usar nombres descriptivos
+
+Mal:
+```
+public int p;
+public Vector3 v;
+
+public void DoIt() 
+{
+  ...
+}
+```
+Mejor:
+```
+public int EnemiesCount;
+public Vector3 SpawnPosition;
+
+public void SpawnPlayer() 
+{
+  ...
 }
 ```
