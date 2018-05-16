@@ -1,5 +1,5 @@
 # Unity
 * [Librerías](https://github.com/celerative/wiki/wiki/%5BUnity%5D-Librer%C3%ADas)
-* [Code Style](www.google.com)
-* [Buenas Prácticas](www.google.com)
-* [Tips de performance](www.google.com)
+* [Code Style](https://github.com/celerative/wiki/wiki/%5BUnity%5D-Code-Style)
+* [Buenas Prácticas](https://github.com/celerative/wiki/wiki/%5BUnity%5D-Buenas-Pr%C3%A1cticas)
+* [Tips de performance](https://github.com/celerative/wiki/wiki/%5BUnity%5D-Tips-de-performance)
