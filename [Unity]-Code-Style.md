@@ -1,9 +1,9 @@
 ## Miembros
-Usar **Pascal Case** para campos y métodos tanto públicos como privados
+Usar **Pascal Case** métodos tanto públicos como privados y **Camel Case** para campos.
 
 Ejemplo:
 ```
-public Vector3 InitialPosition;
+public Vector3 initialPosition;
 
 private void InitializePlayerPosition() 
 {
@@ -67,8 +67,8 @@ public void DoIt()
 ```
 Mejor:
 ```
-public int EnemiesCount;
-public Vector3 SpawnPosition;
+public int enemiesCount;
+public Vector3 spawnPosition;
 
 public void SpawnPlayer() 
 {
