@@ -8,7 +8,7 @@
 
 ## Ejemplos
 
-* Juegos simples de ejemplo [https://blog.github.com/2018-05-16-ludum-dare-41-highlights/])https://blog.github.com/2018-05-16-ludum-dare-41-highlights/)
+* Juegos simples de ejemplo [https://blog.github.com/2018-05-16-ludum-dare-41-highlights/](https://blog.github.com/2018-05-16-ludum-dare-41-highlights/)
 
 ## Misc
 
