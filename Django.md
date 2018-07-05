@@ -1,5 +1,6 @@
 # Profiling views
 https://djangosnippets.org/snippets/10483/
+
 https://github.com/jazzband/django-silk
 
 # debugger inside docker
