@@ -12,6 +12,7 @@
 
 ## Misc
 
+* C# y performance en profundidad. https://jacksondunstan.com/
 * VR/AR Association. Página con info sobre eventos, casos de estudio, cursos y recursos interesantes en general sobre VR y AR. [http://www.thevrara.com](http://www.thevrara.com)
 
 * [Video del Uniteam en la GGJ 2018](https://youtu.be/HeXV2fnXn88?t=1m47s)
