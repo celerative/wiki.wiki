@@ -1,4 +1,4 @@
-## Desafío tecnológico: UX/UI en VR
+## Desafío tecnológico: UX·UI en VR
 ### Mike Alger
 VR Interface Design Manifesto: https://www.youtube.com/watch?v=n3b8hZ5NV2E
 
