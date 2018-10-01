@@ -2,6 +2,7 @@
 * [[Neural Networks]]
 * [[Recommender Systems]]
 * [[Video Classification]]
+* [[NLP]]
 
 # Django
 * [[Django]]
