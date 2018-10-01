@@ -17,3 +17,9 @@
 - https://github.com/ibayer/fastFM
 - https://github.com/jfloff/pywFM
 - https://github.com/coreylynch/pyFM
+
+### slides PyData CBA 2018
+#### MeLi 
+- slides https://slides.com/jbayardo/pydata-cordoba-2018/fullscreen#/
+- Jupyter notebook https://colab.research.google.com/drive/1a4um2HBajvWlrilDRnyI6MxP0XM4fTfA
+
