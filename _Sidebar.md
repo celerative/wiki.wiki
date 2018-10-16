@@ -21,4 +21,4 @@
 * [Tutoriales y recursos](https://github.com/celerative/wiki/wiki/%5BUnity%5D-Tutoriales-y-recursos)
 
 # VR
-* [UX·UI](https://github.com/celerative/wiki/wiki/Desaf%C3%ADo-tecnol%C3%B3gico:-UX-UI-en-VR)
+* [UX·UI](https://github.com/celerative/wiki/wiki/Desaf%C3%ADo-tecnol%C3%B3gico:-UX%C2%B7UI-en-VR)
