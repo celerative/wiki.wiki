@@ -25,3 +25,18 @@
 - slides https://slides.com/jbayardo/pydata-cordoba-2018/fullscreen#/
 - Jupyter notebook https://colab.research.google.com/drive/1a4um2HBajvWlrilDRnyI6MxP0XM4fTfA
 
+
+
+### Bayesian Personalized ranking. 
+- https://arxiv.org/pdf/1205.2618.pdf
+- https://www.coursera.org/lecture/matrix-factorization/personalized-ranking-with-daniel-kluver-s3XJo
+- https://www.youtube.com/watch?v=aKHLf4P3N08
+### ALS
+- 
+
+### Implicit feedback
+- http://yifanhu.net/PUB/cf.pdf
+- Expected percentile ranking metric
+
+### banking
+- http://ceur-ws.org/Vol-1905/recsys2017_poster13.pdf
