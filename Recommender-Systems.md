@@ -9,6 +9,8 @@
 - https://www.coursera.org/specializations/recommender-systems
 
 ### Libs
+- https://github.com/takuti/flurs/
+- https://github.com/takuti/Recommendation.jl
 - http://surpriselib.com/ explained-->(https://www.youtube.com/watch?v=z0dx-YckFko)
 - lightfm https://github.com/lyst/lightfm
 - crab http://muricoca.github.io/crab/tutorial.html
