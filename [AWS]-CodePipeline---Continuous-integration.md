@@ -20,7 +20,8 @@ Creamos un nuevo rol para esta instancia, y seleccionamos insertar build command
 ## Buildspec
 Esto es la especificacion de como va a compilar el codigo.
 Ejemplo:
-`version: 0.2
+```
+version: 0.2
 
 env:
   variables:
@@ -42,7 +43,7 @@ artifacts:
   files:
     - '**/*'
   base-directory: './build/'
-`
+```
 
 
 
