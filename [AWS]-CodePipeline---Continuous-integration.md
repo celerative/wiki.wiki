@@ -26,7 +26,7 @@ version: 0.2
 env:
   variables:
      # KEY: “value”
-	     # OTHER_KEY: “some_value”
+     # OTHER_KEY: “some_value”
 
 phases:
   pre_build:
@@ -44,7 +44,7 @@ artifacts:
     - '**/*'
   base-directory: './build/'
 ```
-
+**La identacion es importante**
 
 
 Es importante tener bien la configuracion de las variables de entorno, ademas, vamos a tener que configurar los permisos del Rol, para poder hacer uso de cloudfront, y S3. Para este caso, el S3, solo va a contener al sitio, en el root del bucket, y antes voy a invalidar la CDN, del mismo bucket, para que se actualice CloudFront, con los nuevos archivos que van a subirse a S3
