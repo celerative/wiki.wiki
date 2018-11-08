@@ -3,45 +3,46 @@
 El primer paso, es crear el CodePipeline, creando un nuevo rol, esto lo vamos a usar más adelante para darle los permisos necesarios, y cómo location de los archivos, elegimos un bucket de S3 (puede ser uno nuevo, o elegir alguno existente)
 
 ## Source
-	Como source, vamos a elegir un repo de GitHub, en un branch, puede ser master, o develop. Como detección de cambios, seleccionamos GitHub webHooks, es la opción recomendada.
+Como source, vamos a elegir un repo de GitHub, en un branch, puede ser master, o develop. Como detección de cambios, seleccionamos GitHub webHooks, es la opción recomendada.
 
 ## Build
-	Para el build, elegimos la opcion AWS CodeBuild. Creamos un nuevo proyecto de CodeBuild.
+Para el build, elegimos la opcion AWS CodeBuild. Creamos un nuevo proyecto de CodeBuild.
 
 ## CodeBuild
-	Elegimos un nombre para el proyecto de CodeBuild, Seleccionamos una imagen gestionada por AWS:
-  SO: Ubuntu
-  Runtime: Node.js
-  Runtime version: 8.11.0
-  Image version: Always use the latest
+Elegimos un nombre para el proyecto de CodeBuild, Seleccionamos una imagen gestionada por AWS:
+* SO: Ubuntu
+*   Runtime: Node.js
+*   Runtime version: 8.11.0
+*   Image version: Always use the latest
 
 Creamos un nuevo rol para esta instancia, y seleccionamos insertar build commands y entramos al editor.
 
 ## Buildspec
 Esto es la especificacion de como va a compilar el codigo.
 Ejemplo:
-	`version: 0.2`
+`version: 0.2
 
-`env:`
-  `variables:`
-     `# KEY: “value”`
-	     `# OTHER_KEY: “some_value”`
+env:
+  variables:
+     # KEY: “value”
+	     # OTHER_KEY: “some_value”
 
-`phases:`
-  `pre_build:`
-    `commands:`
-      `- npm install`
-  `build:`
-    `commands:`
-      `- npm run build-staging`
-  `post_build:`
-    `commands:`
-      `- aws cloudfront create-invalidation --distribution-id {CDN_ID} --paths "/*"`
-      `- aws s3 cp --recursive --acl public-read ./build s3://{BucketName}/`
-`artifacts:`
-  `files:`
-    `- '**/*'`
-  `base-directory: './build/'`
+phases:
+  pre_build:
+    commands:
+      - npm install
+  build:
+    commands:
+      - npm run build-staging
+  post_build:
+    commands:
+      - aws cloudfront create-invalidation --distribution-id {CDN_ID} --paths "/*"
+      - aws s3 cp --recursive --acl public-read ./build s3://{BucketName}/
+artifacts:
+  files:
+    - '**/*'
+  base-directory: './build/'
+`
 
 
 
@@ -53,9 +54,9 @@ Es importante tener bien la configuracion de las variables de entorno, ademas, v
 Vamos a necesitar darle permisos al Rol asignado en la etapa de CodeBuild. Para esto vamos a la consola, y seleccionamos el servicio “IAM”, vamos a la sección Roles, y elegimos el rol que asignamos al servicio de CodeBuild.
 	En este paso vamos a necesitar 2 permisos (Escritura en el S3, e invalidación de la cache para CloudFront)
 	Como son pocos permisos, elegimos inline policy. 
-S3: en el conjunto Write, marcamos la opción PutObject. Resources: All resources.
-CloudFront: en el conjunto Write, marcamos la opción CreateInvalidation
+* S3: en el conjunto Write, marcamos la opción PutObject. Resources: All resources.
+* CloudFront: en el conjunto Write, marcamos la opción CreateInvalidation
 
 ## CloudFront
 
-	Creamos una nueva distribución, con origen el bucket de S3 seleccionado como output de la copia en el buildspec. Configurando el Default Root Object el /index.html
+Creamos una nueva distribución, con origen el bucket de S3 seleccionado como output de la copia en el buildspec. Configurando el Default Root Object el /index.html
