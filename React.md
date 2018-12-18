@@ -1,3 +1,6 @@
+# typescript integration
+- https://github.com/piotrwitek/react-redux-typescript-guide
+
 # bundle optimizations:
 - webpack bundle analyzer 
 	- https://github.com/webpack-contrib/webpack-bundle-analyzer
