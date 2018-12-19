@@ -3,6 +3,7 @@
 * [[Recommender Systems]]
 * [[Video Classification]]
 * [[NLP]]
+* [[Hadoop / Hive / Spark]]
 
 # Django
 * [[Django]]
