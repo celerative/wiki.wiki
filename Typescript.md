@@ -1,3 +1,10 @@
+## React
+
+### React-Router
+you can specify props of components wrapped with `withRouter` by typing them as follows: `RouteComponentProps<{ queryParamName: string }>`
+
+the component type could be `React.FC<RouteComponentProps<{ projectSlug: string }>>`
+
 ## linting
 tslint will only catch some of the bugs, you should also run the typescript compiler `tsc` in CI
 
