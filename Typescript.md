@@ -1,6 +1,16 @@
 ## linting
 tslint will only catch some of the bugs, you should also run the typescript compiler `tsc` in CI
 
+example in package.json:
+```
+"scripts": {
+    "lint": "tslint --project tsconfig.json --config tslint.json 'src/**/*.ts*' && tsc -p tsconfig.json --noEmit",
+},
+"dependencies": {
+    "typescript": "^3.4.3",
+    "tslint": "^5.16.0",
+}
+```
 
 ## Suggestions
 - Add a $TypeFixMe type (aliased to any `export type $TypeFixMe = any`) if migrating to ts an existing js project, instead of allowing implicitany or setting the `any` type. This will help you identify future migration types
