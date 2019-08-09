@@ -23,3 +23,6 @@
 
 # VR
 * [UX·UI](https://github.com/celerative/wiki/wiki/Desaf%C3%ADo-tecnol%C3%B3gico:-UX%C2%B7UI-en-VR)
+
+# Typescript
+* [[Typescript]]
